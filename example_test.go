@@ -1,6 +1,6 @@
 package clerk_test
 
-import "github.com/arthurwhite/clerk"
+import "github.com/0xAHC/clerk"
 
 type User struct {
 	Name string
